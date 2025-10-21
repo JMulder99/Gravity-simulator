@@ -1,4 +1,4 @@
-# First try to set up a gravity simulator in which two or more dots circle each other
+# A gravity simulator in which two or more dots circle each other
 # Jelmer Mulder
 
 from matplotlib import pyplot as plt
