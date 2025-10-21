@@ -1,4 +1,4 @@
-# First try to set up a gravity simulator in which two or more dots circle each other
+# A first version of a gravity simulator in which two or more dots circle each other
 # Jelmer Mulder
 
 from matplotlib import pyplot as plt
@@ -26,7 +26,7 @@ def grav_force(x1, y1, x2, y2, mass1, mass2, G):
     angle =  math.atan((y2 - y1)/(x2 - x1))      #deltay/deltax
     dr = max(((x1-x2)**2 + (y1-y2)**2)**0.5, 0.2)
     force = G * mass1 * mass2 / dr**2
-    xforce = math.cos(angle) * force 
+    xforce = math.cos(angle) * force
     yforce = math.sin(angle) * force
 
     # The direction of force depends on relative location
@@ -83,5 +83,3 @@ for i in range(600):
     plt.draw()
     plt.pause(0.000001)
     plt.clf()
-
-
